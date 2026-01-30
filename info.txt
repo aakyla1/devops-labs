@@ -1,0 +1,3 @@
+Status: Completed Name: [akylai]
+Course: DevOps Essentials
+Week: 1
